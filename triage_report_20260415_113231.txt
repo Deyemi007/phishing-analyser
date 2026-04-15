@@ -1,0 +1,17 @@
+=======================================================
+       PHISHING EMAIL TRIAGE REPORT
+=======================================================
+File Analysed : fake_phishing.eml
+Date          : 2026-04-15 11:32:31
+-------------------------------------------------------
+From          : security@paypa1-support.com
+Reply-To      : harvest@evil-domain.ru
+Return-Path   : <bounce@totally-not-paypal.com>
+Subject       : URGENT: Your account has been suspended - Immediate action required
+Date          : Wed, 15 Apr 2026 10:00:00 +0000
+-------------------------------------------------------
+URLs Found    : 2
+  -> http://paypal-secure-login.suspicious-domain.com/verify
+  -> http://totally-not-paypal.ru/account/login
+Keywords Hit  : verify, password, login, suspended, account, click here, confirm, update your, limited time, act now, unusual activity, unauthorised, validate, expires, immediate, security alert
+=======================================================

@@ -1,0 +1,22 @@
+From: security@paypa1-support.com
+Reply-To: harvest@evil-domain.ru
+Return-Path: <bounce@totally-not-paypal.com>
+To: victim@example.com
+Subject: URGENT: Your account has been suspended - Immediate action required
+Date: Thu, 15 Apr 2026 10:00:00 +0000
+Authentication-Results: spf=fail dkim=fail dmarc=fail
+
+Dear Customer,
+
+We have detected unusual activity on your PayPal account. Your account has been suspended due to unauthorised access attempts.
+
+You must verify your account immediately or it will be permanently closed within 24 hours.
+
+Click here to confirm your identity and restore access:
+http://paypal-secure-login.suspicious-domain.com/verify
+http://totally-not-paypal.ru/account/login
+
+Act now - this is a limited time security alert. Update your password and validate your account details before it expires.
+
+Regards,
+PayPal Security Team
